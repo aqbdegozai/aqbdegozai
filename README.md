@@ -1,8 +1,18 @@
 # aqbdegozai のプラグイン配布所
 
-COM3D2.5 の撮影・ダンス選択、KCES2 のキャラクター編集、CRC3D3 の移動を補助するプラグインを公開しています。
+CustomStudio の日本語化、COM3D2.5 の撮影・ダンス選択、KCES2 のキャラクター編集、CRC3D3 の移動を補助するプラグインを公開しています。
 
 **初めての方へ**　製品名から必要なファイルと導入方法を確認できます。最新版を押すと配布ページが開きます。**Assets** にある製品名入りの ZIP を選んでください。
+
+## CustomStudio ｜ 日本語UI
+
+**[v1.0.0 をダウンロード（ZIP）](https://raw.githubusercontent.com/aqbdegozai/aqbdegozai/main/CustomStudio/CustomStudio_JapaneseUI_Only_1.0.0.zip)**
+
+メニュー、ダイアログ、ツールバーの説明などを日本語で表示する非公式プラグインです。
+
+BepInEx 5（Windows x64）を導入し、CustomStudio を終了します。ZIPを展開し、中の `BepInEx` フォルダーを `CustomStudio.exe` があるフォルダーへ重ねてコピーしてください。
+
+[![CustomStudio 日本語UIの表示例。ウィンドウメニュー、インスペクター、ツールバーの説明](https://raw.githubusercontent.com/aqbdegozai/aqbdegozai/main/CustomStudio/JapaneseUI-v1.0.0.png)](https://raw.githubusercontent.com/aqbdegozai/aqbdegozai/main/CustomStudio/JapaneseUI-v1.0.0.png)
 
 ## COM3D2.5 ｜ 撮影・ダンス
 
