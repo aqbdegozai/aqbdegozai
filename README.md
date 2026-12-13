@@ -12,9 +12,8 @@ CustomStudio の日本語化、COM3D2.5 の撮影・ダンス選択、KCES2 の�
 | [KCES2補助パネル v1.0.10](https://github.com/aqbdegozai/KCES2-Helper-Panel#readme) | F7 で衣装やアクセサリを一覧表示。COM3D2.5・CRC3D3 と連携可能。 | [**ZIP**](https://github.com/aqbdegozai/KCES2-Helper-Panel/releases/download/v1.0.10/KCES2-Helper-Panel-v1.0.10.zip)　[![最新版](https://img.shields.io/github/v/release/aqbdegozai/KCES2-Helper-Panel.svg?label=Latest)](https://github.com/aqbdegozai/KCES2-Helper-Panel/releases/latest) [![累計DL](https://img.shields.io/github/downloads/aqbdegozai/KCES2-Helper-Panel/total.svg?label=%E7%B4%AF%E8%A8%88DL&color=007ec6)](https://github.com/aqbdegozai/KCES2-Helper-Panel/releases) |
 
 **操作動画（17秒）**　歯車メニューから補助パネルと材質エディターを開き、髪型を切り替えます。  
-[音声付きの動画をダウンロード（MP4・フルHD・7.2 MB）](https://raw.githubusercontent.com/aqbdegozai/aqbdegozai/main/media/KCES2-demo.mp4)
 
-[![KCES2で補助パネルと材質エディターを開き、髪型を選ぶ操作のプレビュー](./media/KCES2-demo.webp)](https://raw.githubusercontent.com/aqbdegozai/aqbdegozai/main/media/KCES2-demo.mp4)
+![KCES2で補助パネルと材質エディターを開き、髪型を選ぶ操作のプレビュー](./media/KCES2-demo.webp)
 
 ## CustomStudio ｜ 日本語UI
 
