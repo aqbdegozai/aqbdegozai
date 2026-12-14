@@ -1,6 +1,6 @@
 # aqbdegozai のプラグイン配布所
 
-CustomStudio の日本語化、COM3D2.5 の撮影・ダンス選択、KCES2 のキャラクター編集、CRC3D3 の移動を補助するプラグインを公開しています。
+COM3D2.5 の撮影・ダンス選択、KCES2 のキャラクター編集、CRC3D3 の移動を補助するプラグインを公開しています。
 
 **初めての方へ**　製品名から必要なファイルと導入方法を確認できます。最新版を押すと配布ページが開きます。**Assets** にある製品名入りの ZIP を選んでください。
 
@@ -8,22 +8,12 @@ CustomStudio の日本語化、COM3D2.5 の撮影・ダンス選択、KCES2 の�
 
 | 製品・導入方法 | できること | 最新版・累計DL |
 |---|---|---|
-| [ShaderServant KCES2対応パッチ（SSP） v1.0.6](https://github.com/aqbdegozai/ShaderServant-KCES2-Patch#readme) | F9 で材質を編集。連携先は COM3D2.5・CRC3D3。nprshaders が別途必要です。 | [**ZIP**](https://github.com/aqbdegozai/ShaderServant-KCES2-Patch/releases/download/v1.0.6/SSP-v1.0.6.zip)　[![最新版](https://img.shields.io/github/v/release/aqbdegozai/ShaderServant-KCES2-Patch.svg?label=Latest)](https://github.com/aqbdegozai/ShaderServant-KCES2-Patch/releases/latest) [![累計DL](https://img.shields.io/github/downloads/aqbdegozai/ShaderServant-KCES2-Patch/total.svg?label=%E7%B4%AF%E8%A8%88DL&color=007ec6)](https://github.com/aqbdegozai/ShaderServant-KCES2-Patch/releases) |
+| [ShaderServant KCES2対応パッチ（SSP） v1.1.0](https://github.com/aqbdegozai/ShaderServant-KCES2-Patch#readme) | F9 で材質を編集。連携先は COM3D2.5・CRC3D3。nprshaders が別途必要です。 | [**ZIP**](https://github.com/aqbdegozai/ShaderServant-KCES2-Patch/releases/download/v1.1.0/SSP-v1.1.0.zip)　[![最新版](https://img.shields.io/github/v/release/aqbdegozai/ShaderServant-KCES2-Patch.svg?label=Latest)](https://github.com/aqbdegozai/ShaderServant-KCES2-Patch/releases/latest) [![累計DL](https://img.shields.io/github/downloads/aqbdegozai/ShaderServant-KCES2-Patch/total.svg?label=%E7%B4%AF%E8%A8%88DL&color=007ec6)](https://github.com/aqbdegozai/ShaderServant-KCES2-Patch/releases) |
 | [KCES2補助パネル v1.0.10](https://github.com/aqbdegozai/KCES2-Helper-Panel#readme) | F7 で衣装やアクセサリを一覧表示。COM3D2.5・CRC3D3 と連携可能。 | [**ZIP**](https://github.com/aqbdegozai/KCES2-Helper-Panel/releases/download/v1.0.10/KCES2-Helper-Panel-v1.0.10.zip)　[![最新版](https://img.shields.io/github/v/release/aqbdegozai/KCES2-Helper-Panel.svg?label=Latest)](https://github.com/aqbdegozai/KCES2-Helper-Panel/releases/latest) [![累計DL](https://img.shields.io/github/downloads/aqbdegozai/KCES2-Helper-Panel/total.svg?label=%E7%B4%AF%E8%A8%88DL&color=007ec6)](https://github.com/aqbdegozai/KCES2-Helper-Panel/releases) |
 
 **操作動画（17秒）**　歯車メニューから補助パネルと材質エディターを開き、髪型を切り替えます。  
 
 ![KCES2で補助パネルと材質エディターを開き、髪型を選ぶ操作のプレビュー](./media/KCES2-demo.webp)
-
-## CustomStudio ｜ 日本語UI
-
-**[v1.0.0 をダウンロード（ZIP）](https://raw.githubusercontent.com/aqbdegozai/aqbdegozai/main/CustomStudio/CustomStudio_JapaneseUI_Only_1.0.0.zip)**
-
-メニュー、ダイアログ、ツールバーの説明などを日本語で表示する非公式プラグインです。
-
-BepInEx 5（Windows x64）を導入し、CustomStudio を終了します。ZIPを展開し、中の `BepInEx` フォルダーを `CustomStudio.exe` があるフォルダーへ重ねてコピーしてください。
-
-[![CustomStudio 日本語UIの表示例。ウィンドウメニュー、インスペクター、ツールバーの説明](https://raw.githubusercontent.com/aqbdegozai/aqbdegozai/main/CustomStudio/JapaneseUI-v1.0.0.png)](https://raw.githubusercontent.com/aqbdegozai/aqbdegozai/main/CustomStudio/JapaneseUI-v1.0.0.png)
 
 ## COM3D2.5 ｜ 撮影・ダンス
 
